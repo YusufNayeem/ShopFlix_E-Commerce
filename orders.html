@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders - ShopFlix</title>
+    <link rel="stylesheet" href="homepagestyle.css">
+    <link rel="stylesheet" href="pages.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <div class="topbar">Free delivery on orders over 2,000৳ &nbsp;|&nbsp; Easy 7-day returns</div>
+    <nav class="navbar">
+        <div class="navdiv">
+            <a href="homepage.html" class="logo"><img src="logo.png" alt="ShopFlix"></a>
+            <input type="text" placeholder="Search products and press Enter..." class="search">
+            <i class="ri-menu-line menubtn"></i>
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contactus.html">Contact us</a></li>
+                <li class="iconli" onclick="document.location='wishlist.html'"><i class="ri-heart-line"></i><b class="cnt zero" data-wishcount>0</b></li>
+                <li class="iconli" onclick="document.location='cart.html'"><i class="ri-shopping-bag-line"></i><b class="cnt zero" data-cartcount>0</b></li>
+                <li data-guest><button class="login" onclick="document.location='login.html'">Login</button></li>
+                <li data-guest><button class="login signup" onclick="document.location='signup.html'">Sign up</button></li>
+                <li data-user style="display:none"><span class="hi"><i class="ri-user-3-fill"></i> <b data-username></b></span><a href="orders.html" class="orderlink">Orders</a><button class="login" data-logout>Logout</button></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="pagehead" style="background-image: linear-gradient(rgba(11,18,32,0.6), rgba(11,18,32,0.6)), url('https://runkeeper.com/ja/wp-content/uploads/sites/3/2021/04/Shoe_Article_Header_1200x640_V1.jpg');">
+        <h1>My Orders</h1>
+        <p><a href="homepage.html">Home</a> / Orders</p>
+    </section>
+    <section class="orders">
+        <div id="orderlist"></div>
+        <div class="empty" id="orderempty" style="display:none"><i class="ri-file-list-3-line"></i><h3>No orders yet</h3><p>Your placed orders will show up here</p><button onclick="document.location='shop.html'">Start Shopping</button></div>
+    </section>
+    <footer>
+        <div class="base">
+            <div class="col1">
+                <a href="homepage.html" class="flogo"><img src="logo.png" alt="ShopFlix"></a>
+                <p>At ShopFlix, we believe shopping should be simple, secure and satisfying. We bring you the latest trends, quality products and unbeatable prices, all in one place. Shop smart. Shop fast. Shop with ShopFlix.</p>
+                <div class="icons"><i class="ri-facebook-circle-fill"></i><i class="ri-instagram-line"></i><i class="ri-whatsapp-line"></i></div>
+            </div>
+            <div class="col2">
+                <h3>Quick Links</h3>
+                <a href="homepage.html">Home</a><a href="shop.html">Shop</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="contactus.html">Contact us</a><a href="wishlist.html">My Wishlist</a><a href="cart.html">My Cart</a><a href="orders.html">My Orders</a>
+            </div>
+            <div class="col3">
+                <h3>Contact us</h3>
+                <input type="text" placeholder="E-mail">
+                <input type="text" placeholder="Give us your query">
+                <button>Send</button>
+            </div>
+        </div>
+        <div class="copy">&copy; 2026 ShopFlix. All rights reserved.</div>
+    </footer>
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

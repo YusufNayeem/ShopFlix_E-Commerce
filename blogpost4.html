@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Online Shopping Tips - ShopFlix</title>
+    <link rel="stylesheet" href="homepagestyle.css">
+    <link rel="stylesheet" href="pages.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <div class="topbar">Free delivery on orders over 2,000৳ &nbsp;|&nbsp; Easy 7-day returns</div>
+    <nav class="navbar">
+        <div class="navdiv">
+            <a href="homepage.html" class="logo"><img src="logo.png" alt="ShopFlix"></a>
+            <input type="text" placeholder="Search products and press Enter..." class="search">
+            <i class="ri-menu-line menubtn"></i>
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contactus.html">Contact us</a></li>
+                <li class="iconli" onclick="document.location='wishlist.html'"><i class="ri-heart-line"></i><b class="cnt zero" data-wishcount>0</b></li>
+                <li class="iconli" onclick="document.location='cart.html'"><i class="ri-shopping-bag-line"></i><b class="cnt zero" data-cartcount>0</b></li>
+                <li data-guest><button class="login" onclick="document.location='login.html'">Login</button></li>
+                <li data-guest><button class="login signup" onclick="document.location='signup.html'">Sign up</button></li>
+                <li data-user style="display:none"><span class="hi"><i class="ri-user-3-fill"></i> <b data-username></b></span><a href="orders.html" class="orderlink">Orders</a><button class="login" data-logout>Logout</button></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="pagehead" style="background-image: linear-gradient(rgba(11,18,32,0.6), rgba(11,18,32,0.6)), url('https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c2hvcHBpbmd8ZW58MHx8MHx8fDA%3D');">
+        <h1>Smart Online Shopping Tips</h1>
+        <p><a href="homepage.html">Home</a> / <a href="blog.html">Blog</a> / Article</p>
+    </section>
+    <section class="article">
+        <img src="https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c2hvcHBpbmd8ZW58MHx8MHx8fDA%3D" alt="">
+        <p class="date"><i class="ri-calendar-line"></i> Oct 28, 2026 &nbsp; <i class="ri-user-line"></i> ShopFlix Team</p>
+        <h2>Smart Online Shopping Tips</h2>
+        <p>Simple habits that help you save money and shop safely every time. Whether you are shopping for yourself or for someone special, a little planning goes a long way, and that is exactly what this guide is for.</p>
+        <h3>Start with what you already own</h3>
+        <p>Before buying anything new, look at your current collection. Find the pieces you wear the most and build around them. This saves money and keeps your style consistent.</p>
+        <h3>Quality over quantity</h3>
+        <p>One well made item will always beat three cheap ones. Check the material, the finishing and the reviews, and choose something that will last for years, not weeks.</p>
+        <h3>Our final tip</h3>
+        <p>Keep it simple, stay comfortable and always pick what makes you feel confident. Browse our latest collection and find your perfect match today.</p>
+        <button onclick="document.location='shop.html'">Shop Now</button>
+        <div class="share"><span>Share:</span><i class="ri-facebook-circle-fill"></i><i class="ri-twitter-x-line"></i><i class="ri-whatsapp-line"></i><i class="ri-link" data-copy></i></div>
+        <div class="comments">
+            <h3>Comments (<span id="ccount">2</span>)</h3>
+            <div id="commentlist">
+                <div class="rev"><div class="avatar">R</div><div><h4>Rafi</h4><p>Really helpful tips, thank you!</p></div></div>
+                <div class="rev"><div class="avatar">N</div><div><h4>Nusrat</h4><p>Loved this one. Please write more like this.</p></div></div>
+            </div>
+            <form data-form="comment" novalidate>
+                <div class="field"><input name="name" type="text" placeholder="Your name"><small class="err"></small></div>
+                <div class="field"><textarea name="comment" placeholder="Write a comment..."></textarea><small class="err"></small></div>
+                <button type="submit">Post Comment</button>
+            </form>
+        </div>
+    </section>
+    <section id="blog">
+        <div class="container_text"><h3>More Stories</h3><hr></div>
+        <div class="rowblog">
+            <div class="post">
+                <div class="postimg"><img src="https://assets.vogue.com/photos/5891e0ebb482c0ea0e4db2a8/4:3/w_2560%2Cc_limit/02-lestrange.jpg" alt=""></div>
+                <div class="posttext">
+                    <p class="date"><i class="ri-calendar-line"></i> Nov 20, 2026</p>
+                    <h3>5 Winter Outfits You Must Try</h3>
+                    <p>Layer up with these simple ideas that keep you warm and stylish all season.</p>
+                    <a href="blogpost1.html">Read more <i class="ri-arrow-right-line"></i></a>
+                </div>
+            </div>
+            <div class="post">
+                <div class="postimg"><img src="https://www.watchswiss.com/wp-content/uploads/2018/12/Website-News-Images_0014_WOS-25th-Anniversary-2100x1400_0001_TSU07791.jpg" alt=""></div>
+                <div class="posttext">
+                    <p class="date"><i class="ri-calendar-line"></i> Nov 12, 2026</p>
+                    <h3>How to Choose the Perfect Watch</h3>
+                    <p>A quick guide to picking a watch that matches your style and your budget.</p>
+                    <a href="blogpost2.html">Read more <i class="ri-arrow-right-line"></i></a>
+                </div>
+            </div>
+            <div class="post">
+                <div class="postimg"><img src="https://runkeeper.com/ja/wp-content/uploads/sites/3/2021/04/Shoe_Article_Header_1200x640_V1.jpg" alt=""></div>
+                <div class="posttext">
+                    <p class="date"><i class="ri-calendar-line"></i> Nov 05, 2026</p>
+                    <h3>Best Sneakers for Everyday Comfort</h3>
+                    <p>Our top picks for shoes that look great and feel even better all day long.</p>
+                    <a href="blogpost3.html">Read more <i class="ri-arrow-right-line"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="news">
+        <h2>Join the ShopFlix Family</h2>
+        <p>Get new offers and updates straight to your inbox</p>
+        <div class="newsbox">
+            <input type="text" placeholder="Enter your e-mail">
+            <button>Subscribe</button>
+        </div>
+    </section>
+    <footer>
+        <div class="base">
+            <div class="col1">
+                <a href="homepage.html" class="flogo"><img src="logo.png" alt="ShopFlix"></a>
+                <p>At ShopFlix, we believe shopping should be simple, secure and satisfying. We bring you the latest trends, quality products and unbeatable prices, all in one place. Shop smart. Shop fast. Shop with ShopFlix.</p>
+                <div class="icons"><i class="ri-facebook-circle-fill"></i><i class="ri-instagram-line"></i><i class="ri-whatsapp-line"></i></div>
+            </div>
+            <div class="col2">
+                <h3>Quick Links</h3>
+                <a href="homepage.html">Home</a><a href="shop.html">Shop</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="contactus.html">Contact us</a><a href="wishlist.html">My Wishlist</a><a href="cart.html">My Cart</a><a href="orders.html">My Orders</a>
+            </div>
+            <div class="col3">
+                <h3>Contact us</h3>
+                <input type="text" placeholder="E-mail">
+                <input type="text" placeholder="Give us your query">
+                <button>Send</button>
+            </div>
+        </div>
+        <div class="copy">&copy; 2026 ShopFlix. All rights reserved.</div>
+    </footer>
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

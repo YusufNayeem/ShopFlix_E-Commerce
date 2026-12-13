@@ -1,0 +1,640 @@
+/* ShopFlix colors (taken from the logo) 
+   navy  #0b1220 | coral #fb5a4a | pink-red #ff2d55 | sage #D9ECC7 */
+*{
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f6fbf0;
+    color: #0b1220;
+}
+button{
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* top strip */
+.topbar{
+    background-color: #0b1220;
+    color: #D9ECC7;
+    text-align: center;
+    padding: 8px;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+/* navbar */
+.navbar{
+    background-color: #D9ECC7;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.navdiv{
+    height: 80px;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo img{
+    height: 55px;
+    display: block;
+    transition: 0.3s;
+}
+.logo:hover img{
+    transform: scale(1.08);
+}
+.search{
+    height: 40px;
+    width: 280px;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    padding-left: 20px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.search:focus{
+    border-color: #fb5a4a;
+    transform: scale(1.04);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+}
+li{
+    list-style: none;
+    display: inline-block;
+}
+li a{
+    color: #0b1220;
+    font-size: 17px;
+    margin-right: 24px;
+    font-weight: bold;
+    padding-bottom: 4px;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s;
+}
+li a:hover{
+    color: #ff2d55;
+    border-bottom: 3px solid #ff2d55;
+}
+li i{
+    font-size: 24px;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+li i:hover{
+    color: #ff2d55;
+    transform: scale(1.2);
+}
+button.login{
+    height: 38px;
+    width: 90px;
+    border: none;
+    border-radius: 20px;
+    background-color: #0b1220;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+button.login:hover{
+    background-color: #ff2d55;
+    transform: scale(1.1);
+}
+
+/* hero with parallax background */
+header{
+    height: 680px;
+    position: relative;
+    background-image: url('https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c2hvcHBpbmd8ZW58MHx8MHx8fDA%3D');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+}
+/* dark overlay layer: fades away on hover */
+header::before, #sale::before, .pagehead::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(11, 18, 32, 0.6), rgba(11, 18, 32, 0.6));
+    transition: opacity 0.8s ease;
+}
+#sale::before{
+    background: linear-gradient(rgba(11, 18, 32, 0.7), rgba(251, 90, 74, 0.45));
+}
+header:hover::before, #sale:hover::before, .pagehead:hover::before{
+    opacity: 0;
+}
+header .buy, #sale .saletext, .pagehead h1, .pagehead p{
+    position: relative;
+    z-index: 1;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+header .buy button, #sale .saletext button{
+    text-shadow: none;
+}
+.buy{
+    color: white;
+    max-width: 600px;
+}
+.buy h4{
+    color: #D9ECC7;
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.buy h1{
+    font-size: 4rem;
+    margin: 10px 0;
+}
+.buy h1 span{
+    color: #fb5a4a;
+}
+.buy p{
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+.buy button{
+    height: 55px;
+    width: 160px;
+    border: none;
+    border-radius: 30px;
+    background-color: #fb5a4a;
+    color: white;
+    font-weight: bold;
+    font-size: 17px;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+.buy button:hover{
+    background-color: #ff2d55;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 20px rgba(0, 0, 0, 0.3);
+}
+.buy button.ghost{
+    background-color: transparent;
+    border: 2px solid #D9ECC7;
+    color: #D9ECC7;
+}
+.buy button.ghost:hover{
+    background-color: #D9ECC7;
+    color: #0b1220;
+}
+
+/* features */
+#features{
+    background-color: #D9ECC7;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+}
+.feature{
+    text-align: center;
+    width: 220px;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+.feature:hover{
+    background-color: white;
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.12);
+}
+.feature i{
+    font-size: 40px;
+    color: #fb5a4a;
+}
+.feature h4{
+    margin: 8px 0 4px;
+}
+.feature p{
+    color: #4a5568;
+    font-size: 14px;
+}
+
+/* section heading */
+.container_text{
+    text-align: center;
+    padding-top: 70px;
+    padding-bottom: 40px;
+}
+.container_text h3{
+    font-size: 2.3rem;
+}
+.container_text hr{
+    width: 90px;
+    height: 4px;
+    border: none;
+    border-radius: 4px;
+    background: linear-gradient(to right, #fb5a4a, #ff2d55);
+    margin: 12px auto;
+}
+.container_text p{
+    color: #4a5568;
+}
+
+/* categories */
+.rowl{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 60px 30px;
+}
+.one{
+    position: relative;
+    width: 33%;
+    height: 340px;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.one img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s;
+}
+.one:hover img{
+    transform: scale(1.15);
+}
+.details{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 25px;
+    color: white;
+    background: linear-gradient(transparent, rgba(11, 18, 32, 0.9));
+    transform: translateY(55px);
+    transition: 0.4s;
+}
+.one:hover .details{
+    transform: translateY(0);
+}
+.details button{
+    margin-top: 12px;
+    height: 40px;
+    width: 120px;
+    border: none;
+    border-radius: 20px;
+    background-color: #fb5a4a;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.details button:hover{
+    background-color: #ff2d55;
+}
+
+/* products */
+.rowa{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 60px 70px;
+}
+.product{
+    position: relative;
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+.product:hover{
+    transform: translateY(-12px);
+    box-shadow: 0 20px 30px rgba(251, 90, 74, 0.25);
+}
+.pimg{
+    height: 260px;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #f1f7ea;
+}
+.pimg img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: 0.5s;
+}
+.product:hover .pimg img{
+    transform: scale(1.12);
+}
+.badge{
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    z-index: 1;
+    background-color: #ff2d55;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 15px;
+}
+.star{
+    margin-top: 15px;
+    color: #f5b400;
+}
+.product h5{
+    font-size: 18px;
+    margin: 6px 0;
+}
+.product h4{
+    color: #fb5a4a;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+.product button{
+    height: 42px;
+    width: 140px;
+    border: none;
+    border-radius: 20px;
+    background-color: #0b1220;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.product button:hover{
+    background-color: #ff2d55;
+    transform: scale(1.08);
+}
+
+/* sale banner with second parallax image */
+#sale{
+    height: 450px;
+    position: relative;
+    background-image: url('https://assets.vogue.com/photos/5891e0ebb482c0ea0e4db2a8/4:3/w_2560%2Cc_limit/02-lestrange.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.saletext h4{
+    color: #D9ECC7;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+.saletext h1{
+    font-size: 3.5rem;
+    margin: 10px 0;
+}
+.saletext h1 span{
+    color: #D9ECC7;
+}
+.saletext p{
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+}
+.saletext button{
+    height: 55px;
+    width: 180px;
+    border: none;
+    border-radius: 30px;
+    background-color: #D9ECC7;
+    color: #0b1220;
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.3s;
+}
+.saletext button:hover{
+    background-color: #ff2d55;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* blog */
+#blog{
+    background-color: #eef7e5;
+    padding-bottom: 80px;
+}
+.rowblog{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 60px;
+}
+.post{
+    width: 33%;
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+.post:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15);
+}
+.postimg{
+    height: 220px;
+    overflow: hidden;
+}
+.postimg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s;
+}
+.post:hover .postimg img{
+    transform: scale(1.12);
+}
+.posttext{
+    padding: 22px;
+}
+.date{
+    color: #fb5a4a;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+.posttext h3{
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+.post:hover h3{
+    color: #ff2d55;
+}
+.posttext p{
+    color: #4a5568;
+    line-height: 1.5;
+}
+.posttext a{
+    display: inline-block;
+    margin-top: 14px;
+    color: #0b1220;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.posttext a:hover{
+    color: #ff2d55;
+    transform: translateX(8px);
+}
+
+/* newsletter */
+#news{
+    background-color: #D9ECC7;
+    text-align: center;
+    padding: 70px 20px;
+}
+#news h2{
+    font-size: 2.2rem;
+}
+#news p{
+    margin: 8px 0 25px;
+    color: #4a5568;
+}
+.newsbox input{
+    height: 50px;
+    width: 380px;
+    border: 2px solid transparent;
+    border-radius: 30px 0 0 30px;
+    padding-left: 25px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.newsbox input:focus{
+    border-color: #fb5a4a;
+}
+.newsbox button{
+    height: 50px;
+    width: 140px;
+    border: none;
+    border-radius: 0 30px 30px 0;
+    background-color: #fb5a4a;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.newsbox button:hover{
+    background-color: #ff2d55;
+}
+
+/* footer */
+footer{
+    background-color: #0b1220;
+    color: #cfd8c6;
+    padding-top: 50px;
+}
+.base{
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    padding: 0 60px 40px;
+}
+.col1{
+    width: 40%;
+}
+.flogo img{
+    height: 55px;
+    background-color: white;
+    padding: 6px 14px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+.flogo img:hover{
+    transform: scale(1.06);
+}
+.col1 p{
+    line-height: 1.7;
+}
+.icons{
+    margin-top: 18px;
+}
+.icons i{
+    font-size: 32px;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.icons i:hover{
+    color: #fb5a4a;
+    transform: translateY(-6px);
+}
+.col2 h3, .col3 h3{
+    color: #D9ECC7;
+    margin-bottom: 15px;
+}
+.col2 a{
+    display: block;
+    color: #cfd8c6;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+.col2 a:hover{
+    color: #fb5a4a;
+    padding-left: 8px;
+}
+.col3 input{
+    display: block;
+    height: 40px;
+    width: 260px;
+    border: none;
+    border-radius: 10px;
+    padding-left: 15px;
+    margin-bottom: 12px;
+    outline: none;
+}
+.col3 button{
+    height: 40px;
+    width: 100px;
+    border: none;
+    border-radius: 10px;
+    background-color: #fb5a4a;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.col3 button:hover{
+    background-color: #ff2d55;
+}
+.copy{
+    text-align: center;
+    padding: 18px;
+    border-top: 1px solid #25304a;
+    font-size: 14px;
+}
+
+/* extra: active link + signup button */
+li a.active{
+    color: #ff2d55;
+    border-bottom: 3px solid #ff2d55;
+}
+button.login{
+    margin-right: 8px;
+}
+button.signup{
+    background-color: transparent;
+    color: #0b1220;
+    border: 2px solid #0b1220;
+}
+button.signup:hover{
+    background-color: #ff2d55;
+    border-color: #ff2d55;
+    color: white;
+}
+.pimg{
+    cursor: pointer;
+}

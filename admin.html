@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - ShopFlix</title>
+    <link rel="stylesheet" href="dash.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body class="panel" data-dash="admin">
+    <aside class="side" id="side">
+        <a class="brand" href="admin.html"><img src="logo.png" alt="ShopFlix"><span>Admin Panel</span></a>
+        <nav class="menu">
+            <button class="on" data-view="v-over" data-title="Dashboard"><i class="ri-dashboard-line"></i> Dashboard </button>
+            <button data-view="v-users" data-title="Users"><i class="ri-group-line"></i> Users </button>
+            <button data-view="v-prod" data-title="Products"><i class="ri-store-2-line"></i> Products </button>
+            <button data-view="v-orders" data-title="Orders"><i class="ri-file-list-3-line"></i> Orders <span class="count" id="c-orders">0</span></button>
+            <button data-view="v-msgs" data-title="Messages"><i class="ri-mail-line"></i> Messages <span class="count" id="c-msgs">0</span></button>
+        </nav>
+        <div class="sidefoot"><button data-logout><i class="ri-logout-box-r-line"></i> Logout</button></div>
+    </aside>
+    <div class="main">
+        <header class="top">
+            <button class="burger" id="burger"><i class="ri-menu-line"></i></button>
+            <h1 id="ptitle">Dashboard</h1>
+            <div class="who"><div class="av" id="wav">?</div><div><b id="wname">Loading...</b><small id="wrole"></small></div></div>
+        </header>
+        <main class="content">
+            <section class="view on" id="v-over">
+                <div class="stats" id="astats"></div>
+                <div class="row2">
+                    <div class="card"><div class="chead"><h3>Sales - last 7 days</h3></div><div id="achart"></div></div>
+                    <div class="card"><div class="chead"><h3>Orders by status</h3></div><div id="abreak"></div></div>
+                </div>
+                <div class="row2">
+                    <div class="card">
+                        <div class="chead"><h3>Recent orders</h3><button class="link" data-view="v-orders" data-title="Orders">View all</button></div>
+                        <div class="twrap" id="arecent"></div>
+                    </div>
+                    <div class="card">
+                        <div class="chead"><h3>Newest users</h3><button class="link" data-view="v-users" data-title="Users">View all</button></div>
+                        <div id="anew"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="view" id="v-users">
+                <div class="card">
+                    <div class="chead"><h3>All users</h3></div>
+                    <div class="tools">
+                        <input id="usearch" type="text" placeholder="Search by name or e-mail...">
+                        <select id="urole"><option value="">All roles</option><option value="customer">Customers</option><option value="seller">Sellers</option><option value="admin">Admins</option></select>
+                    </div>
+                    <div class="twrap" id="utable"></div>
+                </div>
+            </section>
+
+            <section class="view" id="v-prod">
+                <div class="card">
+                    <div class="chead"><h3>All products</h3></div>
+                    <div class="tools"><input id="apsearch" type="text" placeholder="Search by product or seller..."></div>
+                    <div class="twrap" id="aptable"></div>
+                </div>
+            </section>
+
+            <section class="view" id="v-orders">
+                <div class="card">
+                    <div class="chead"><h3>All orders</h3></div>
+                    <div class="brk" id="aofilter"></div>
+                    <div class="tools"><input id="aosearch" type="text" placeholder="Search by order number or customer..."></div>
+                    <div class="twrap" id="aotable"></div>
+                </div>
+            </section>
+
+            <section class="view" id="v-msgs">
+                <div class="card"><div class="chead"><h3>Contact messages</h3></div><div id="amsgs"></div></div>
+            </section>
+        </main>
+    </div>
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+    <script src="dash.js"></script>
+</body>
+</html>

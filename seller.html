@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Center - ShopFlix</title>
+    <link rel="stylesheet" href="dash.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body class="panel" data-dash="seller">
+    <aside class="side" id="side">
+        <a class="brand" href="seller.html"><img src="logo.png" alt="ShopFlix"><span>Seller Center</span></a>
+        <nav class="menu">
+            <button class="on" data-view="v-over" data-title="Dashboard"><i class="ri-dashboard-line"></i> Dashboard </button>
+            <button data-view="v-prod" data-title="My Products"><i class="ri-store-2-line"></i> My Products </button>
+            <button data-view="v-add" data-title="Add Product"><i class="ri-add-circle-line"></i> Add Product </button>
+            <button data-view="v-orders" data-title="Orders"><i class="ri-file-list-3-line"></i> Orders <span class="count" id="c-orders">0</span></button>
+        </nav>
+        <div class="sidefoot"><button data-logout><i class="ri-logout-box-r-line"></i> Logout</button></div>
+    </aside>
+    <div class="main">
+        <header class="top">
+            <button class="burger" id="burger"><i class="ri-menu-line"></i></button>
+            <h1 id="ptitle">Dashboard</h1>
+            <div class="who"><div class="av" id="wav">?</div><div><b id="wname">Loading...</b><small id="wrole"></small></div></div>
+        </header>
+        <main class="content">
+            <section class="view on" id="v-over">
+                <div class="stats" id="sstats"></div>
+                <div class="row2">
+                    <div class="card"><div class="chead"><h3>Revenue - last 7 days</h3></div><div id="schart"></div></div>
+                    <div class="card"><div class="chead"><h3>Low stock</h3></div><div id="slow"></div></div>
+                </div>
+                <div class="card">
+                    <div class="chead"><h3>Recent orders</h3><button class="link" data-view="v-orders" data-title="Orders">View all</button></div>
+                    <div class="twrap" id="srecent"></div>
+                </div>
+            </section>
+
+            <section class="view" id="v-prod">
+                <div class="card">
+                    <div class="chead"><h3>My Products</h3><button class="btn" data-view="v-add" data-title="Add Product"><i class="ri-add-line"></i> Add Product</button></div>
+                    <div class="tools"><input id="psearch" type="text" placeholder="Search your products..."></div>
+                    <div class="twrap" id="ptable"></div>
+                </div>
+            </section>
+
+            <section class="view" id="v-add">
+                <div class="card">
+                    <div class="chead"><h3 id="pformtitle">Add a new product</h3></div>
+                    <form id="pform" class="dform" novalidate>
+                        <div><label>Product name</label><input name="name" type="text" maxlength="80" placeholder="e.g. Rolex Datejust"></div>
+                        <div><label>Category</label><select name="cat"><option value="clothing">Clothing</option><option value="watches">Watches</option><option value="shoes">Shoes</option><option value="bags">Bags &amp; Perfume</option></select></div>
+                        <div><label>Price (৳)</label><input name="price" type="number" min="1" placeholder="e.g. 2500"></div>
+                        <div><label>Old price (৳) - optional, shows a strike-through</label><input name="old" type="number" min="0" placeholder="0"></div>
+                        <div><label>Stock (items available)</label><input name="stock" type="number" min="0" value="10"></div>
+                        <div><label>Badge - optional (New, Hot, -20%)</label><input name="badge" type="text" maxlength="12"></div>
+                        <div class="wide"><label>Image link (must start with https://)</label><input name="img" type="text" placeholder="https://..."></div>
+                        <div class="wide"><label>Description</label><textarea name="desc" maxlength="1000" placeholder="Tell customers about this product..."></textarea></div>
+                        <div class="actions"><button class="btn" type="submit" id="psave">Add Product</button><button class="ghost" type="button" id="pcancel">Cancel</button></div>
+                    </form>
+                </div>
+            </section>
+
+            <section class="view" id="v-orders">
+                <div class="card">
+                    <div class="chead"><h3>Orders containing your products</h3></div>
+                    <div class="brk" id="ofilter"></div>
+                    <div class="twrap" id="otable"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+    <script src="dash.js"></script>
+</body>
+</html>

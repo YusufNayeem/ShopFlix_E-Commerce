@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puma Sports Shoe - ShopFlix</title>
+    <link rel="stylesheet" href="homepagestyle.css">
+    <link rel="stylesheet" href="pages.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <div class="topbar">Free delivery on orders over 2,000৳ &nbsp;|&nbsp; Easy 7-day returns</div>
+    <nav class="navbar">
+        <div class="navdiv">
+            <a href="homepage.html" class="logo"><img src="logo.png" alt="ShopFlix"></a>
+            <input type="text" placeholder="Search products and press Enter..." class="search">
+            <i class="ri-menu-line menubtn"></i>
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contactus.html">Contact us</a></li>
+                <li class="iconli" onclick="document.location='wishlist.html'"><i class="ri-heart-line"></i><b class="cnt zero" data-wishcount>0</b></li>
+                <li class="iconli" onclick="document.location='cart.html'"><i class="ri-shopping-bag-line"></i><b class="cnt zero" data-cartcount>0</b></li>
+                <li data-guest><button class="login" onclick="document.location='login.html'">Login</button></li>
+                <li data-guest><button class="login signup" onclick="document.location='signup.html'">Sign up</button></li>
+                <li data-user style="display:none"><span class="hi"><i class="ri-user-3-fill"></i> <b data-username></b></span><a href="orders.html" class="orderlink">Orders</a><button class="login" data-logout>Logout</button></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="pagehead" style="background-image: linear-gradient(rgba(11,18,32,0.6), rgba(11,18,32,0.6)), url('https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c2hvcHBpbmd8ZW58MHx8MHx8fDA%3D');">
+        <h1>Puma Sports Shoe</h1>
+        <p><a href="homepage.html">Home</a> / <a href="shop.html">Shop</a> / Shoes</p>
+    </section>
+    <section class="detail" data-id="8">
+        <div class="dimg"><img src="https://www.golfposer.com/media/catalog/product/p/u/puma-golf-shoes-gs-x-efekt-black-2024-37920702-1-front.jpg" alt="Puma Sports Shoe"></div>
+        <div class="dinfo">
+            <p class="dcat">Shoes</p>
+            <h1>Puma Sports Shoe</h1>
+            <div class="star">★★★★★ <span>(3 reviews)</span></div>
+            <h2>20,000৳ </h2>
+            <p class="stock"><i class="ri-checkbox-circle-fill"></i> In stock</p>
+            <p class="ddesc">Light, comfortable and built for all-day wear. Soft cushioning, strong grip and a stylish look that goes with everything.</p>
+            <select id="size" data-need="1"><option value="">Select Size</option><option>38</option><option>39</option><option>40</option><option>41</option><option>42</option><option>43</option><option>44</option></select>
+            <div class="qty"><button id="qminus">-</button><span id="qval">1</span><button id="qplus">+</button></div>
+            <div class="dbtn">
+                <button class="cartbtn" id="addcart"><i class="ri-shopping-bag-line"></i> Add to Cart</button>
+                <button class="buybtn" id="buynow">Buy Now</button>
+                <button class="heart" data-wish="8" title="Add to wishlist"><i class="ri-heart-line"></i></button>
+            </div>
+            <ul class="dlist">
+                <li><i class="ri-truck-line"></i> Free delivery over 2,000৳</li>
+                <li><i class="ri-arrow-go-back-line"></i> 7 days easy return</li>
+                <li><i class="ri-shield-check-line"></i> 100% original product</li>
+            </ul>
+        </div>
+    </section>
+    <section class="tabsec">
+        <div class="tabbar"><button class="on" data-tab="t1">Description</button><button data-tab="t2">Details</button><button data-tab="t3">Reviews (<span id="revcount">3</span>)</button></div>
+        <div class="tabpane on" id="t1"><p>Light, comfortable and built for all-day wear. Soft cushioning, strong grip and a stylish look that goes with everything. Designed for people who care about quality and style, this product is carefully checked before it leaves our store. Easy to use, easy to love, and backed by our 7-day return policy.</p></div>
+        <div class="tabpane" id="t2"><ul class="dl2"><li><span>Category</span><span>Shoes</span></li><li><span>Product ID</span><span>SF-1008</span></li><li><span>Delivery</span><span>2-3 working days</span></li><li><span>Return</span><span>7 days</span></li><li><span>Warranty</span><span>6 months</span></li></ul></div>
+        <div class="tabpane" id="t3">
+            <div id="revlist"><div class="rev"><div class="avatar">R</div><div><h4>Rafi</h4><div class="star">★★★★★</div><p>Excellent quality, exactly as shown in the pictures. Delivery was quick too.</p></div></div><div class="rev"><div class="avatar">N</div><div><h4>Nusrat</h4><div class="star">★★★★★</div><p>Very happy with this purchase. Worth every taka.</p></div></div><div class="rev"><div class="avatar">T</div><div><h4>Tanvir</h4><div class="star">★★★★★</div><p>Good product and nice packaging. Will buy again.</p></div></div></div>
+            <form data-form="review" class="revform" novalidate>
+                <h3>Write a review</h3>
+                <div class="field"><input name="name" type="text" placeholder="Your name"><small class="err"></small></div>
+                <div class="field"><select name="rating"><option value="5">5 stars</option><option value="4">4 stars</option><option value="3">3 stars</option><option value="2">2 stars</option><option value="1">1 star</option></select></div>
+                <div class="field"><textarea name="comment" placeholder="Share your experience..."></textarea><small class="err"></small></div>
+                <button type="submit">Submit Review</button>
+            </form>
+        </div>
+    </section>
+    <section id="featured">
+        <div class="container_text"><h3>Relevant Products</h3><hr><p>Hopefully this will ease your findings</p></div>
+        <div class="rowa">
+            <div class="product" data-id="1" data-name="nike sports shoe" data-cat="shoes" data-price="15000">
+                <span class="badge">Hot</span>
+                <button class="wishbtn" data-wish="1" title="Add to wishlist"><i class="ri-heart-line"></i></button>
+                <div class="pimg" onclick="document.location='product1.html'"><img src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco/a13c263c-12b7-499f-9f77-848cd0600cf4/NIKE+INTERACT+RUN.png" alt="Nike Sports Shoe"></div>
+                <div class="star"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
+                <h5>Nike Sports Shoe</h5>
+                <h4>15,000৳</h4>
+                <button class="buy1" onclick="document.location='product1.html'">Buy Now</button>
+            </div>
+            <div class="product" data-id="7" data-name="adidas sports shoe" data-cat="shoes" data-price="15000">
+                <span class="badge">Hot</span>
+                <button class="wishbtn" data-wish="7" title="Add to wishlist"><i class="ri-heart-line"></i></button>
+                <div class="pimg" onclick="document.location='product7.html'"><img src="https://img2.ans-media.com/i/840x1260/SS23-OBU0KM-99X_F1.webp?v=1732045578" alt="Adidas Sports Shoe"></div>
+                <div class="star"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
+                <h5>Adidas Sports Shoe</h5>
+                <h4>15,000৳</h4>
+                <button class="buy1" onclick="document.location='product7.html'">Buy Now</button>
+            </div>
+            <div class="product" data-id="9" data-name="woodland boots" data-cat="shoes" data-price="15000">
+                <span class="badge">-10%</span>
+                <button class="wishbtn" data-wish="9" title="Add to wishlist"><i class="ri-heart-line"></i></button>
+                <div class="pimg" onclick="document.location='product9.html'"><img src="https://img.drz.lazcdn.com/static/bd/p/e209c63614c4fb71ac68df20eaf1d47a.jpg_720x720q80.jpg" alt="Woodland Boots"></div>
+                <div class="star"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
+                <h5>Woodland Boots</h5>
+                <h4>15,000৳ <del>16,700৳</del></h4>
+                <button class="buy1" onclick="document.location='product9.html'">Buy Now</button>
+            </div>
+        </div>
+    </section>
+    <section id="news">
+        <h2>Join the ShopFlix Family</h2>
+        <p>Get new offers and updates straight to your inbox</p>
+        <div class="newsbox">
+            <input type="text" placeholder="Enter your e-mail">
+            <button>Subscribe</button>
+        </div>
+    </section>
+    <footer>
+        <div class="base">
+            <div class="col1">
+                <a href="homepage.html" class="flogo"><img src="logo.png" alt="ShopFlix"></a>
+                <p>At ShopFlix, we believe shopping should be simple, secure and satisfying. We bring you the latest trends, quality products and unbeatable prices, all in one place. Shop smart. Shop fast. Shop with ShopFlix.</p>
+                <div class="icons"><i class="ri-facebook-circle-fill"></i><i class="ri-instagram-line"></i><i class="ri-whatsapp-line"></i></div>
+            </div>
+            <div class="col2">
+                <h3>Quick Links</h3>
+                <a href="homepage.html">Home</a><a href="shop.html">Shop</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="contactus.html">Contact us</a><a href="wishlist.html">My Wishlist</a><a href="cart.html">My Cart</a><a href="orders.html">My Orders</a>
+            </div>
+            <div class="col3">
+                <h3>Contact us</h3>
+                <input type="text" placeholder="E-mail">
+                <input type="text" placeholder="Give us your query">
+                <button>Send</button>
+            </div>
+        </div>
+        <div class="copy">&copy; 2026 ShopFlix. All rights reserved.</div>
+    </footer>
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
